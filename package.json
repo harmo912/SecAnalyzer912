@@ -1,0 +1,17 @@
+{
+  "name": "secanalyzer912",
+  "version": "1.0.0",
+  "description": "Audit de sécurité web en ligne de commande",
+  "type": "module",
+  "bin": { "secanalyzer912": "dist/cli.js" },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc && chmod +x dist/cli.js",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "prepare": "npm run build"
+  },
+  "engines": { "node": ">=20" },
+  "license": "MIT",
+  "author": "Harmo (harmo912)",
+  "devDependencies": { "typescript": "^5.9.0", "@types/node": "^22.0.0" }
+}
